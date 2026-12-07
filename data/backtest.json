@@ -3,19 +3,19 @@
   "horizon_days": 5,
   "markets": {
     "KOSPI": {
-      "samples": 218,
-      "hit_rate": 0.5505,
-      "avg_forward_return": 0.607,
-      "suggested_weight": 0.1009,
+      "samples": 219,
+      "hit_rate": 0.5479,
+      "avg_forward_return": 0.6046,
+      "suggested_weight": 0.0959,
       "best_signal_label": "모멘텀 롱",
       "lookback_days": 20,
       "horizon_days": 5
     },
     "KOSDAQ": {
-      "samples": 218,
-      "hit_rate": 0.5229,
-      "avg_forward_return": -0.3369,
-      "suggested_weight": 0.0459,
+      "samples": 219,
+      "hit_rate": 0.5205,
+      "avg_forward_return": -0.3532,
+      "suggested_weight": 0.0411,
       "best_signal_label": "모멘텀 숏",
       "lookback_days": 20,
       "horizon_days": 5
