@@ -1,30 +1,30 @@
 {
   "phase": "close",
-  "morning_generated_kst": "2026-12-16T20:12:58+09:00",
-  "close_generated_kst": "2026-12-17T02:49:34+09:00",
+  "morning_generated_kst": "2026-12-17T13:54:58+09:00",
+  "close_generated_kst": "2026-12-17T16:14:55+09:00",
   "trading_date": "2026-12-17",
   "morning_prediction_label": "상승 우세",
   "morning_prediction_bias": "bullish",
   "close_prediction_label": "상승 우세",
   "primary_market": "KOSPI",
-  "primary_hit": false,
-  "feedback_eligible": false,
-  "feedback_reason": "오전 예측일(2026-12-16)과 마감 분석일(2026-12-17)이 달라 피드백 표본에 반영하지 않았습니다.",
+  "primary_hit": true,
+  "feedback_eligible": true,
+  "feedback_reason": "동일 거래일 오전 예측과 마감 데이터를 비교했습니다.",
   "markets": {
     "KOSPI": {
-      "morning": 5039.6899,
-      "close": 5010.04,
-      "change_pct": -0.59
+      "morning": 5127.1699,
+      "close": 5153.6602,
+      "change_pct": 0.52
     },
     "KOSDAQ": {
-      "morning": 732.52,
-      "close": 740.52,
-      "change_pct": 1.09
+      "morning": 737.38,
+      "close": 743.46,
+      "change_pct": 0.82
     }
   },
   "adjustment": {
-    "action": "피드백 보류",
-    "reason": "오전 예측일(2026-12-16)과 마감 분석일(2026-12-17)이 달라 피드백 표본에 반영하지 않았습니다.",
-    "applied": false
+    "action": "가중치 유지",
+    "reason": "오전 9시 예측이 KOSPI 당일 방향과 일치했습니다. 오후 4시 데이터로 최신 리포트와 대시보드를 갱신했습니다.",
+    "applied": true
   }
 }
