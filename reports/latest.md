@@ -1,9 +1,9 @@
 # 한국 주식시장 방향성 리포트
 
-- 생성 시각: `2026-12-17T16:14:55+09:00`
+- 생성 시각: `2026-12-17T23:00:46+09:00`
 - 단기 판정: **상승 우세** / 신뢰도: 중간~높음
 - 중기 판정: **상승 우세** / 신뢰도: 중간~높음
-- 총점: **2.95** = 상승 4.0 + 하락 -1.05
+- 총점: **3.32** = 상승 4.0 + 하락 -0.68
 
 ## 핵심 시장 지표
 
@@ -11,17 +11,17 @@
 |---|---:|---|
 | KOSPI | N/A |  |
 | KOSDAQ | N/A |  |
-| USD/KRW | 1,345.33 | 1M 0.92% |
+| USD/KRW | 1,345.77 | 1M 0.96% |
 | SOX | 1W 1.54% | 1M -2.50% |
-| VIX | 23.77 | 위험선호/공포 지표 |
-| WTI | 79.82 | 1M -7.20% |
+| VIX | 22.23 | 위험선호/공포 지표 |
+| WTI | 80.47 | 1M -6.44% |
 
 ## KOSPI/KOSDAQ 분리 모델
 
 | 시장 | 단기 판정 | 중기 판정 | 총점 | 상승점수 | 하락점수 |
 |---|---|---|---:|---:|---:|
-| KOSPI | 상승 우세 | 상승 우세 | 2.95 | 4.0 | -1.05 |
-| KOSDAQ | 상승 우세 | 상승 우세 | 2.95 | 4.0 | -1.05 |
+| KOSPI | 상승 우세 | 상승 우세 | 3.32 | 4.0 | -0.68 |
+| KOSDAQ | 상승 우세 | 상승 우세 | 3.32 | 4.0 | -0.68 |
 
 ## 예측 모델표
 
@@ -30,15 +30,15 @@
 | 가격/추세 | KOSPI 중기 모멘텀 | 1M +1.70%, 3M -22.24%, 6M -40.94% | 하락 | -0.5 | 높음 | 지수 자체의 중기 추세가 강하면 급락보다 눌림 후 재상승 확률이 커진다. |
 | 수급 | KOSPI 외국인 순매수 | 5D 0억, 10D 0억 | 상승 | 1.0 | 매우 높음 | 한국 시장은 외국인 매매가 단기 방향을 지배하는 경우가 많다. |
 | 수급 | KOSPI 개인 순매수 방어 | 개인 5D 0억, 기관 5D 0억 | 중립 | 0.0 | 중간 | 외국인 매도를 개인이 받아내는 구조는 단기 과열/분산 매물 신호가 될 수 있다. |
-| 환율 | USD/KRW | 1,345.33, 1M +0.92% | 하락 | 0.5 | 높음 | 원화 약세는 외국인 환차손 우려와 할인율 부담을 높인다. |
+| 환율 | USD/KRW | 1,345.77, 1M +0.96% | 하락 | 0.5 | 높음 | 원화 약세는 외국인 환차손 우려와 할인율 부담을 높인다. |
 | 글로벌/반도체 | Philadelphia SOX 단기 흐름 | 1W +1.54%, 1M -2.50% | 하락 | 0.0 | 높음 | 한국 반도체 대형주는 미국 반도체 지수와 단기 연동성이 높다. |
 | 펀더멘털 | 반도체/HBM·수출 뉴스 | 수출·반도체·HBM 긍정 키워드 확인 | 상승 | 1.5 | 높음 | 한국 지수의 이익 개선은 반도체 수출 사이클에 크게 의존한다. |
-| 금리 | 미국 10년물 | 4.895%, 1M -4.41% | 하락 | 0.0 | 중간~높음 | 미 장기금리 상승은 성장주와 고PER 반도체 밸류에이션을 압박한다. |
-| 리스크 | VIX | 23.77 | 상승 | 0.0 | 중간 | VIX 20 이하에서는 위기성 급락보다 일반 조정일 가능성이 커진다. |
-| 원자재 | WTI 유가 | 79.82달러, 1M -7.20% | 하락 | 0.0 | 중간 | 고유가는 한국의 비용·무역수지·물가 부담을 키운다. |
+| 금리 | 미국 10년물 | 4.943%, 1M -3.14% | 하락 | 0.0 | 중간~높음 | 미 장기금리 상승은 성장주와 고PER 반도체 밸류에이션을 압박한다. |
+| 리스크 | VIX | 22.23 | 상승 | 0.0 | 중간 | VIX 20 이하에서는 위기성 급락보다 일반 조정일 가능성이 커진다. |
+| 원자재 | WTI 유가 | 80.47달러, 1M -6.44% | 하락 | 0.0 | 중간 | 고유가는 한국의 비용·무역수지·물가 부담을 키운다. |
 | 업종 | 반도체/자동차 장중 흐름 | 반도체 +0.00%, 자동차 +0.00% | 상승 | 0.5 | 높음 | KOSPI 지수 기여도가 큰 업종이 밀리면 지수 조정 압력이 커진다. |
 | 국내금리 | 한국은행 기준금리 | 2.50% | 상승 | 0.5 | 중간 | 국내 기준금리 안정은 밸류에이션 하방을 일부 완충한다. |
-| 피드백 | 전일 09시 예측 vs 마감 장세 | 전일 09시 예측 불일치: 예측=bullish, 실제=bearish(-2.80%) | 하락 | -0.55 | 동적 | 전일 오전 예측과 마감 장세의 적중/불일치 결과를 다음 장세 예측 점수에 반영한다. |
+| 피드백 | 전일 09시 예측 vs 마감 장세 | 전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.52%) | 하락 | -0.18 | 동적 | 전일 오전 예측과 마감 장세의 적중/불일치 결과를 다음 장세 예측 점수에 반영한다. |
 
 ## 백테스트 요약
 
@@ -50,10 +50,10 @@
 ## 피드백 반영
 
 - 적용 여부: 적용
-- 점수 보정: **-0.55**
-- 누적 표본: 108
-- 누적 적중률: 42.59%
-- 최근 피드백: 전일 09시 예측 불일치: 예측=bullish, 실제=bearish(-2.80%)
+- 점수 보정: **-0.18**
+- 누적 표본: 109
+- 누적 적중률: 43.12%
+- 최근 피드백: 전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.52%)
 
 ## 결론
 
@@ -64,10 +64,10 @@
 ## 주요 뉴스 헤드라인
 
 - [[오늘 증시 전망] 코스피 5,000선 회복에도 외국인 매도 지속…미국 반도체주 반등 주목 - 업코리아](https://news.google.com/rss/articles/CBMibkFVX3lxTE1XMERsUVpvMHlMNXFBLXlDN0pQMWhuek14T3QyMHM5WnJTRkRMM2RCeDdLMDI4Y3U4VVFZOTdzUlJqNzlNV0NQNXdOT1ljY2pUcEhINmRzcUpJM2hTaU9WWEU0TEN2MlNCak9SNHVB?oc=5) — 업코리아
-- [[오늘 증시 전망] '검은 금요일' 코스피 5,064…반도체 반등·오라클 실적이 5,000선 시험대 - 톱뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GOWVsblFaY3lXNVp5YTdqU3EyN3hqdVdBMGd1UlB1dnZKRTdSMHVFNDluVDgtR0tfdDhJYVg2cS1oWFp3NXNkcUx3QWN0YVgxVFFPZjVyLUFUSW9YaHJDdXJrcjlpampfNVNLV0gtRQ?oc=5) — 톱뉴스
 - [[증시분석] 코스피 장중 4,900선도 붕괴…외국인 10조원 매도, 5,000선 지킬까 - 강릉뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE9weG95UUduTm95QlVDT2RqdHlCX3NhWllodFpyaEd2R2txRzVfcTZoT2ZBcklkUEw2VG1EQ2tPbElTcmM3WElqRmVfV3JsX3p3ZUVrVlhFZTZaQWtrR0Q1UW9ETW5QcHBiNDJVaU9Xaw?oc=5) — 강릉뉴스
-- [[오늘 증시 전망] 코스피 5,000선 위태…외국인 8거래일 연속 매도에 환율까지 급등 - 업코리아](https://news.google.com/rss/articles/CBMibkFVX3lxTFBsQUNfblZ2YW8teFhQT0NieUNScTY1REQ0VHo5TThZeE9MNERuUHJ4bVA2WXd3c0JJYVd4cUZ3MDcxUy1jUDRvdlN5NmI5WnpxWTJmcjc5YlRBc2MyWDNnaDNudzVPdDZwcGVkSHRB?oc=5) — 업코리아
 - [[다음 주 증시 전망] 반등 열쇠 쥔 '외국인·환율'…연말 배당·저PBR 순환매 새 변수 - 톱뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE5UblFRdlZxSnVTcU9BRnNHZVBORlZxQ2N6UlVReFdkU1IycnNmYVQ5djNRNkhORHZyc0NXVENTdzh1QXFoV0EtWHNYUk5sMUVtRlV0bUs5N0dlS291bFlQa2pJNFpmY2k4R19FRERQZw?oc=5) — 톱뉴스
+- [[오늘 증시 전망] 코스피 5,000선 위태…외국인 8거래일 연속 매도에 환율까지 급등 - 업코리아](https://news.google.com/rss/articles/CBMibkFVX3lxTFBsQUNfblZ2YW8teFhQT0NieUNScTY1REQ0VHo5TThZeE9MNERuUHJ4bVA2WXd3c0JJYVd4cUZ3MDcxUy1jUDRvdlN5NmI5WnpxWTJmcjc5YlRBc2MyWDNnaDNudzVPdDZwcGVkSHRB?oc=5) — 업코리아
+- [[오늘 증시 전망] '검은 금요일' 코스피 5,064…반도체 반등·오라클 실적이 5,000선 시험대 - 톱뉴스](https://news.google.com/rss/articles/CBMib0FVX3lxTE1GOWVsblFaY3lXNVp5YTdqU3EyN3hqdVdBMGd1UlB1dnZKRTdSMHVFNDluVDgtR0tfdDhJYVg2cS1oWFp3NXNkcUx3QWN0YVgxVFFPZjVyLUFUSW9YaHJDdXJrcjlpampfNVNLV0gtRQ?oc=5) — 톱뉴스
 - [7000피 아슬아슬한데 "1만2000 간다"…외국인 돌아온 코스피, 복병은 - 머니투데이](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtYk1BaU5NLUlPdWlyUTFldGdmX2NJbm9IVjBnaG1oTllIVXNIMUstX1JFRDZBOG0yVFFROWZNb3Q4TmI4V3ZUT2JQdjE2dWNQY1ZFMUxzQkduNGVDVUZORzZ2Q184WGZI0gFuQVVfeXFMUHpoR3RYWHJtNG04SWtxS25pajJGZFBFTktlRWZBb0dTdzNibV8ybXFrSndDbjBiWi0zN01zY3R6RVVablQ5eU1KT3RXamxadHR4bnNSb0J3b2dYUjhBQy1KT3JIOHo4SEl1YlhNYXc?oc=5) — 머니투데이
 - [[주간시황] AI 투심 냉각에 나스닥 7.7% 급락…코스피도 반도체 약세에 '휘청' : 네이버 블로그 - Naver Blog](https://news.google.com/rss/articles/CBMijwFBVV95cUxPdGJIb2pYZWV0bnFRRXBLTEFrNlo1WE51b2xsMlJRTWt3a3lWTThWSWhuaXVoUlVZNTN3UXl2M3U0eUJTU1JYYXhKRVdPbEh6RS1vaTB6RlBubGltY3ZuanRZajNHMnQwUGdrUklBOTVZTDIyenpnWmIyamNYT1dseGoybVZuUXB1bThDR2RKYw?oc=5) — Naver Blog
 - [[AI MY 증시전망] "하루 만에 뒤집힌 흐름, 코스피 반등 시도" - 뉴스핌](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UQkZTR3dQQjktWkRIM0JpZ3dmTjVHcWJrOGdqOHlOU05MR216eHN1TFRCQ2taUUZUNUU3R0d3c1djRlRlUFVwaVMyeXhwbU40bURhU1JfT0l6MEVx?oc=5) — 뉴스핌
