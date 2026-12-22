@@ -1,21 +1,18 @@
 {
   "version": 1,
-  "samples": 111,
-  "hits": 48,
+  "samples": 112,
+  "hits": 49,
   "misses": 63,
-  "hit_rate": 0.4324,
-  "next_session_score_adjustment": -0.13,
+  "hit_rate": 0.4375,
+  "next_session_score_adjustment": 0.05,
   "last_actual_bias": "bullish",
   "last_feedback": {
-    "summary": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.90%)",
+    "summary": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.22%)",
     "hit": true,
     "predicted_bias": "bullish",
     "actual_bias": "bullish",
-    "kospi_change_pct": 0.9,
-    "close_generated_kst": "2026-12-21T16:14:29+09:00",
-    "trading_date": "2026-12-21"
-  },
-  "last_skipped_feedback": {
-    "reason": "오전 예측일(2026-12-21)과 마감 분석일(2026-12-22)이 달라 피드백 표본에 반영하지 않았습니다."
+    "kospi_change_pct": 0.22,
+    "close_generated_kst": "2026-12-22T16:14:45+09:00",
+    "trading_date": "2026-12-22"
   }
 }
