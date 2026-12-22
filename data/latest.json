@@ -1,7 +1,7 @@
 {
   "snapshot": {
-    "generated_utc": "2026-12-22T07:14:45Z",
-    "generated_kst": "2026-12-22T16:14:45+09:00",
+    "generated_utc": "2026-12-22T14:50:13Z",
+    "generated_kst": "2026-12-22T23:50:13+09:00",
     "naver_indices": {
       "KOSPI": {
         "source": "https://finance.naver.com/sise/sise_index.naver?code=KOSPI"
@@ -2022,7 +2022,7 @@
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKQ11?range=1y&interval=1d"
       },
       "KOSPI200": {
-        "currency": "KRW",
+        "currency": null,
         "exchange": "KSC",
         "regularMarketPrice": 792.02,
         "history": [
@@ -6023,7 +6023,7 @@
       "KRW per USD": {
         "currency": "KRW",
         "exchange": "CCY",
-        "regularMarketPrice": 1341.32,
+        "regularMarketPrice": 1337.8,
         "history": [
           {
             "date": "2025-12-22",
@@ -7063,24 +7063,24 @@
           },
           {
             "date": "2026-12-22",
-            "close": 1341.3199
+            "close": 1337.8
           }
         ],
         "latest_date": "2026-12-22",
-        "latest": 1341.3199,
-        "1d_change_pct": -0.08,
-        "1w_change_pct": 1.37,
-        "1m_change_pct": -0.22,
-        "3m_change_pct": -1.55,
-        "6m_change_pct": -12.63,
-        "1y_change_pct": -7.09,
+        "latest": 1337.8,
+        "1d_change_pct": -0.34,
+        "1w_change_pct": 1.1,
+        "1m_change_pct": -0.48,
+        "3m_change_pct": -1.81,
+        "6m_change_pct": -12.86,
+        "1y_change_pct": -7.33,
         "symbol": "KRW=X",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/KRW%3DX?range=1y&interval=1d"
       },
       "US Dollar Index": {
         "currency": "USD",
         "exchange": "NYB",
-        "regularMarketPrice": 106.287,
+        "regularMarketPrice": 106.073,
         "history": [
           {
             "date": "2025-12-22",
@@ -8088,23 +8088,23 @@
           },
           {
             "date": "2026-12-22",
-            "close": 106.287
+            "close": 106.073
           }
         ],
         "latest_date": "2026-12-22",
-        "latest": 106.287,
-        "1d_change_pct": 0.12,
-        "1w_change_pct": 0.54,
-        "1m_change_pct": 2.39,
-        "3m_change_pct": 5.13,
-        "6m_change_pct": 4.6,
+        "latest": 106.073,
+        "1d_change_pct": -0.08,
+        "1w_change_pct": 0.33,
+        "1m_change_pct": 2.18,
+        "3m_change_pct": 4.92,
+        "6m_change_pct": 4.39,
         "symbol": "DX-Y.NYB",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1y&interval=1d"
       },
       "S&P500": {
         "currency": "USD",
         "exchange": "SNP",
-        "regularMarketPrice": 7349.16,
+        "regularMarketPrice": 7305.09,
         "history": [
           {
             "date": "2025-12-22",
@@ -9109,22 +9109,26 @@
           {
             "date": "2026-12-21",
             "close": 7349.1602
+          },
+          {
+            "date": "2026-12-22",
+            "close": 7305.0898
           }
         ],
-        "latest_date": "2026-12-21",
-        "latest": 7349.1602,
-        "1d_change_pct": 0.66,
-        "1w_change_pct": 5.22,
-        "1m_change_pct": 2.42,
-        "3m_change_pct": -5.35,
-        "6m_change_pct": -0.22,
+        "latest_date": "2026-12-22",
+        "latest": 7305.0898,
+        "1d_change_pct": -0.6,
+        "1w_change_pct": 5.97,
+        "1m_change_pct": 5.71,
+        "3m_change_pct": -5.2,
+        "6m_change_pct": -0.72,
         "symbol": "^GSPC",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=1y&interval=1d"
       },
       "Nasdaq": {
         "currency": "USD",
         "exchange": "NIM",
-        "regularMarketPrice": 25017.283,
+        "regularMarketPrice": 24683.467,
         "history": [
           {
             "date": "2025-12-22",
@@ -10129,22 +10133,26 @@
           {
             "date": "2026-12-21",
             "close": 25017.2793
+          },
+          {
+            "date": "2026-12-22",
+            "close": 24683.4668
           }
         ],
-        "latest_date": "2026-12-21",
-        "latest": 25017.2793,
-        "1d_change_pct": 0.52,
-        "1w_change_pct": 7.33,
-        "1m_change_pct": 4.77,
-        "3m_change_pct": -8.17,
-        "6m_change_pct": -2.23,
+        "latest_date": "2026-12-22",
+        "latest": 24683.4668,
+        "1d_change_pct": -1.33,
+        "1w_change_pct": 6.83,
+        "1m_change_pct": 9.13,
+        "3m_change_pct": -8.36,
+        "6m_change_pct": -3.11,
         "symbol": "^IXIC",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?range=1y&interval=1d"
       },
       "Philadelphia SOX": {
         "currency": "USD",
         "exchange": "NIM",
-        "regularMarketPrice": 10125.616,
+        "regularMarketPrice": 9562.025,
         "history": [
           {
             "date": "2025-12-22",
@@ -11149,22 +11157,26 @@
           {
             "date": "2026-12-21",
             "close": 10125.6201
+          },
+          {
+            "date": "2026-12-22",
+            "close": 9562.0254
           }
         ],
-        "latest_date": "2026-12-21",
-        "latest": 10125.6201,
-        "1d_change_pct": -0.67,
-        "1w_change_pct": 13.95,
-        "1m_change_pct": 7.49,
-        "3m_change_pct": -20.21,
-        "6m_change_pct": -24.9,
+        "latest_date": "2026-12-22",
+        "latest": 9562.0254,
+        "1d_change_pct": -5.57,
+        "1w_change_pct": 8.17,
+        "1m_change_pct": 13.72,
+        "3m_change_pct": -23.71,
+        "6m_change_pct": -28.95,
         "symbol": "^SOX",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?range=1y&interval=1d"
       },
       "VIX": {
         "currency": "USD",
         "exchange": "CXI",
-        "regularMarketPrice": 17.0,
+        "regularMarketPrice": 17.75,
         "history": [
           {
             "date": "2025-12-22",
@@ -12181,23 +12193,27 @@
           {
             "date": "2026-12-21",
             "close": 17.0
+          },
+          {
+            "date": "2026-12-22",
+            "close": 17.75
           }
         ],
-        "latest_date": "2026-12-21",
-        "latest": 17.0,
-        "1d_change_pct": -2.24,
-        "1w_change_pct": -30.92,
-        "1m_change_pct": -52.63,
-        "3m_change_pct": 11.99,
-        "6m_change_pct": -10.01,
-        "1y_change_pct": 21.43,
+        "latest_date": "2026-12-22",
+        "latest": 17.75,
+        "1d_change_pct": 4.41,
+        "1w_change_pct": -30.12,
+        "1m_change_pct": -33.32,
+        "3m_change_pct": 13.27,
+        "6m_change_pct": -3.59,
+        "1y_change_pct": 31.77,
         "symbol": "^VIX",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1y&interval=1d"
       },
       "US 10Y yield": {
         "currency": "USD",
         "exchange": "CGI",
-        "regularMarketPrice": 5.01,
+        "regularMarketPrice": 5.009,
         "history": [
           {
             "date": "2025-12-22",
@@ -13202,22 +13218,26 @@
           {
             "date": "2026-12-21",
             "close": 5.01
+          },
+          {
+            "date": "2026-12-22",
+            "close": 5.009
           }
         ],
-        "latest_date": "2026-12-21",
-        "latest": 5.01,
-        "1d_change_pct": 0.62,
-        "1w_change_pct": 3.11,
-        "1m_change_pct": -0.83,
-        "3m_change_pct": 0.85,
-        "6m_change_pct": 11.51,
+        "latest_date": "2026-12-22",
+        "latest": 5.009,
+        "1d_change_pct": -0.02,
+        "1w_change_pct": 3.51,
+        "1m_change_pct": 1.97,
+        "3m_change_pct": -2.05,
+        "6m_change_pct": 13.79,
         "symbol": "^TNX",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1y&interval=1d"
       },
       "WTI crude": {
         "currency": "USD",
         "exchange": "NYM",
-        "regularMarketPrice": 81.74,
+        "regularMarketPrice": 83.85,
         "history": [
           {
             "date": "2025-12-22",
@@ -14225,23 +14245,23 @@
           },
           {
             "date": "2026-12-22",
-            "close": 81.74
+            "close": 83.85
           }
         ],
         "latest_date": "2026-12-22",
-        "latest": 81.74,
-        "1d_change_pct": -0.24,
-        "1w_change_pct": 7.44,
-        "1m_change_pct": -2.67,
-        "3m_change_pct": -11.31,
-        "6m_change_pct": 16.21,
+        "latest": 83.85,
+        "1d_change_pct": 2.33,
+        "1w_change_pct": 10.21,
+        "1m_change_pct": -0.15,
+        "3m_change_pct": -9.02,
+        "6m_change_pct": 19.21,
         "symbol": "CL=F",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1y&interval=1d"
       },
       "Gold": {
         "currency": "USD",
         "exchange": "CMX",
-        "regularMarketPrice": 3609.7,
+        "regularMarketPrice": 3613.7,
         "history": [
           {
             "date": "2025-12-22",
@@ -15249,23 +15269,23 @@
           },
           {
             "date": "2026-12-22",
-            "close": 3609.7
+            "close": 3613.7
           }
         ],
         "latest_date": "2026-12-22",
-        "latest": 3609.7,
-        "1d_change_pct": -0.72,
-        "1w_change_pct": -3.43,
-        "1m_change_pct": 2.68,
-        "3m_change_pct": -16.41,
-        "6m_change_pct": -9.96,
+        "latest": 3613.7,
+        "1d_change_pct": -0.61,
+        "1w_change_pct": -3.33,
+        "1m_change_pct": 2.8,
+        "3m_change_pct": -16.32,
+        "6m_change_pct": -9.86,
         "symbol": "GC=F",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1y&interval=1d"
       },
       "iShares MSCI Korea ETF": {
         "currency": "USD",
         "exchange": "PCX",
-        "regularMarketPrice": 127.41,
+        "regularMarketPrice": 123.66,
         "history": [
           {
             "date": "2025-12-22",
@@ -16270,15 +16290,19 @@
           {
             "date": "2026-12-21",
             "close": 127.41
+          },
+          {
+            "date": "2026-12-22",
+            "close": 123.66
           }
         ],
-        "latest_date": "2026-12-21",
-        "latest": 127.41,
-        "1d_change_pct": 1.62,
-        "1w_change_pct": -8.65,
-        "1m_change_pct": -5.33,
-        "3m_change_pct": -33.85,
-        "6m_change_pct": -33.71,
+        "latest_date": "2026-12-22",
+        "latest": 123.66,
+        "1d_change_pct": -2.94,
+        "1w_change_pct": 3.64,
+        "1m_change_pct": 0.32,
+        "3m_change_pct": -33.39,
+        "6m_change_pct": -37.31,
         "symbol": "EWY",
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/EWY?range=1y&interval=1d"
       }
@@ -16363,16 +16387,16 @@
         "source": "https://news.google.com/rss/search?q=%ED%95%9C%EA%B5%AD+%EC%A6%9D%EC%8B%9C+%EC%BD%94%EC%8A%A4%ED%94%BC+%EC%A0%84%EB%A7%9D+%EC%99%B8%EA%B5%AD%EC%9D%B8+%ED%99%98%EC%9C%A8+%EB%B0%98%EB%8F%84%EC%B2%B4&hl=ko&gl=KR&ceid=KR%3Ako",
         "items": [
           {
-            "title": "[국내증시 전망] 코스피 상승 기대 속 삼성전자·SK하이닉스 주목…환율 1335원 - 톱스타뉴스",
-            "source": "톱스타뉴스",
-            "pubDate": "Mon, 21 Dec 2026 22:20:39 GMT",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pQlhhZmY0UjFEdUlwRDlmVGhEMExGU0c5RVJoM20zM20taGdmVTdENFl1bk01bXl3ckQwVDhYZk51QjA1NTNpSG5QaGktRHdxM3NYYUwxVWhuUnctcGNOLU0wUjh6Q0piLWdaV0wtQjBzZw?oc=5"
-          },
-          {
             "title": "[오늘 증시 전망] 코스피 5,000선 회복에도 외국인 매도 지속…미국 반도체주 반등 주목 - 업코리아",
             "source": "업코리아",
             "pubDate": "Thu, 17 Dec 2026 01:47:18 GMT",
             "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XMERsUVpvMHlMNXFBLXlDN0pQMWhuek14T3QyMHM5WnJTRkRMM2RCeDdLMDI4Y3U4VVFZOTdzUlJqNzlNV0NQNXdOT1ljY2pUcEhINmRzcUpJM2hTaU9WWEU0TEN2MlNCak9SNHVB?oc=5"
+          },
+          {
+            "title": "[국내증시 전망] 코스피 상승 기대 속 삼성전자·SK하이닉스 주목…환율 1335원 - 톱스타뉴스",
+            "source": "톱스타뉴스",
+            "pubDate": "Mon, 21 Dec 2026 22:20:39 GMT",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pQlhhZmY0UjFEdUlwRDlmVGhEMExGU0c5RVJoM20zM20taGdmVTdENFl1bk01bXl3ckQwVDhYZk51QjA1NTNpSG5QaGktRHdxM3NYYUwxVWhuUnctcGNOLU0wUjh6Q0piLWdaV0wtQjBzZw?oc=5"
           },
           {
             "title": "[다음 주 증시 전망] 반등 열쇠 쥔 '외국인·환율'…연말 배당·저PBR 순환매 새 변수 - 톱뉴스",
@@ -16405,10 +16429,10 @@
             "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zSV9WeHJCMkEtRndUT09TX2tOTjNnWEhVSndvNXJOa2p0dEVQNF84eVhGR29VVUoxRE0xTVVVeDl4bG82ekhwSl9ZVUs5UjhPTWdRMUJIV0l2TFRwME9VdTREY1VUMWx6eDUzTHNLTQ?oc=5"
           },
           {
-            "title": "[오늘 증시 전망] 코스피 4,700선 회복했지만 상승폭 축소…27일 외국인 수급·환율이 관건 - 업코리아",
-            "source": "업코리아",
-            "pubDate": "Fri, 27 Nov 2026 08:00:00 GMT",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CMkFEdXBqQ3dRX0x4c3Y4M00tU1Z3LWxqcjJEWkFIbTNOR2JNUDNXZFllMExnYkdxVUFDNmQybTJSM2VhQWl4MS1WTDdmYmVDMGMzMUZPWC1WN0pYRmdPWFZCWXVxR0M4a1YwSW93?oc=5"
+            "title": "[오늘 증시 전망] '검은 금요일' 코스피 5,064…반도체 반등·오라클 실적이 5,000선 시험대 - 톱뉴스",
+            "source": "톱뉴스",
+            "pubDate": "Sun, 13 Dec 2026 20:46:53 GMT",
+            "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1GOWVsblFaY3lXNVp5YTdqU3EyN3hqdVdBMGd1UlB1dnZKRTdSMHVFNDluVDgtR0tfdDhJYVg2cS1oWFp3NXNkcUx3QWN0YVgxVFFPZjVyLUFUSW9YaHJDdXJrcjlpampfNVNLV0gtRQ?oc=5"
           }
         ]
       },
@@ -16417,16 +16441,16 @@
         "source": "https://news.google.com/rss/search?q=Korea+stock+market+outlook+Kospi+foreign+investors+won+semiconductor+exports&hl=ko&gl=KR&ceid=KR%3Ako",
         "items": [
           {
+            "title": "Foreign Investors Keep Selling as U.S. Chip Export Curbs Jolt KOSPI - Seoul Economic Daily",
+            "source": "Seoul Economic Daily",
+            "pubDate": "Tue, 22 Dec 2026 09:04:31 GMT",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQU1ORXp4b3BPN0wyZVRRT3h6TjZoQTZmRl9WOVRINmVSclFzXzlUZ19OSjJzeDV1TEwtanZDelA1ZmNCTDItenRUUnh3VDJiaHdyLXphOGJ0clBod2FVRjNmSFJsOENSTldRdXlwN1VvNEdRTjM1Y0dWU0JpS0IyMl80eTJIZmpDd2NCSDRwS0xJWUhmWExmb0hXOGZaUFhkc3c?oc=5"
+          },
+          {
             "title": "SC First Bank recommends adjusting domestic stock allocation as KOSPI approaches 6,000 - 뉴스웍스",
             "source": "뉴스웍스",
             "pubDate": "Mon, 21 Dec 2026 09:25:17 GMT",
             "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSbTdhR0J0eFJiZi16MndGSkVpTEROTlh6M0VDTi1XMW41YldmcW9BMUZvczRuRER4NDRYbkRVVnNhM2FLYzNFa3h6cjBjb0ZLcTdqX1B5ZzNuYW1FWTN3S0lWc2xWV2VvcE1NMQ?oc=5"
-          },
-          {
-            "title": "KOSPI Opens Lower as U.S. Chip Curbs Chill Wall Street Rally - Seoul Economic Daily",
-            "source": "Seoul Economic Daily",
-            "pubDate": "Tue, 22 Dec 2026 00:20:51 GMT",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTYzdXp4Y1ZidDh6ZW94Skoxd0hqRHVhVEd6TDJHSGFvNjZOdkt5dFpmTGdTREpxVFlsU2kycWJlTkNJMG5tR3hNc3BJa3JIZkF6cWtRY2c2cHpPdU9TVzdkdTRUbGRFMXNOZENYQkpwRjdySlBLMDhJcGFHNkpNRGJLOE1DZlJjbVcyMWg4Z29kREMxcmdURXRxc0ZGR3dG?oc=5"
           },
           {
             "title": "도널드 트럼프 미 대통령, 긴축·통상압박 속 미국 증시·코스피 요동 - 브레이크뉴스",
@@ -16435,10 +16459,10 @@
             "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE56WXF0ZTBnLUtCTnRQejFnVm5iQTdmWVVabGFCSVpOTk4yMThHYUFsZGE2eE45RHNvODJGdzlLdkFQZnhwaEthQg?oc=5"
           },
           {
-            "title": "KOSPI Seeks Year-End Rebound as U.S. Prices, Korea Exports Loom - Seoul Economic Daily",
+            "title": "KOSPI Opens Lower as U.S. Chip Curbs Chill Wall Street Rally - Seoul Economic Daily",
             "source": "Seoul Economic Daily",
-            "pubDate": "Sun, 20 Dec 2026 21:00:21 GMT",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVpJZ0VaMUk3M2l6TkdqTzZDTDhLRGpVamotMjhUUHlXLWtRcEhDbW51eDlVMlRTNDRQb09HNE83U2dDUnFBc2tBSEhxanpDNkxHOTlOSVNxYWpzbTNIVDdHTUdsWmM3Rjk3VkptX05DeHF2aEpiMGVWdjlyRTBELUI0UnJ5Q1BnUGx0Xzd1RU9YM1pITW1YQjBmUUpMYldO?oc=5"
+            "pubDate": "Tue, 22 Dec 2026 00:20:51 GMT",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRTYzdXp4Y1ZidDh6ZW94Skoxd0hqRHVhVEd6TDJHSGFvNjZOdkt5dFpmTGdTREpxVFlsU2kycWJlTkNJMG5tR3hNc3BJa3JIZkF6cWtRY2c2cHpPdU9TVzdkdTRUbGRFMXNOZENYQkpwRjdySlBLMDhJcGFHNkpNRGJLOE1DZlJjbVcyMWg4Z29kREMxcmdURXRxc0ZGR3dG?oc=5"
           },
           {
             "title": "Will the won-dollar rate fall into the 1,200-won range, or return to the 1,400s? - 경향신문",
@@ -16453,16 +16477,16 @@
             "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LZ1B0clhRelR5LWhNVWJaZElwM0Q1aHlLaXpORGoxZVQwT3ZiRWRzNFdKQzJXZ2pteGpSRjJXZUhxMjRRZG5rV05ZaFIyMkhZVUk3X0RYdFJqWDJPQmljN0ZrMm7SAWhBVV95cUxOaWxMdUgyMFBRN1JtRVEyWE92SzVZV0FyclpPb0ktWG9welVOMHkyalQ3aWRzWDZ4cV9Rd2h2enBxanM1cnQ4cGxMWDlVUzIxaFJlczBQN1ZRR1VFem5RazBzTUNBa193bA?oc=5"
           },
           {
+            "title": "KOSPI Seeks Year-End Rebound as U.S. Prices, Korea Exports Loom - Seoul Economic Daily",
+            "source": "Seoul Economic Daily",
+            "pubDate": "Sun, 20 Dec 2026 21:00:21 GMT",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeVpJZ0VaMUk3M2l6TkdqTzZDTDhLRGpVamotMjhUUHlXLWtRcEhDbW51eDlVMlRTNDRQb09HNE83U2dDUnFBc2tBSEhxanpDNkxHOTlOSVNxYWpzbTNIVDdHTUdsWmM3Rjk3VkptX05DeHF2aEpiMGVWdjlyRTBELUI0UnJ5Q1BnUGx0Xzd1RU9YM1pITW1YQjBmUUpMYldO?oc=5"
+          },
+          {
             "title": "KOSPI Opens 3% Higher as Chip Stocks Rally, Nears 5,200 - Seoul Economic Daily",
             "source": "Seoul Economic Daily",
             "pubDate": "Thu, 17 Dec 2026 00:20:41 GMT",
             "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWDYtTmNWUDdySDY2QVV4anV0TWV0NnpxSmNUd1VOc1dma2EwODJ2eXZvUGZSMHlWWG02ckVWRGR5NjEzYnY2ZmhwX012NVdVc0dDMWQ1VGFrcGs0X3lFTXV3elZNTVVkd0pQQkVvY0l1TENjUnRaWEp5X2ZSTnhwSHI0eG1kaDN2YWh5MDd4VTByYjBJaFJBWGp1Q2lQT0UtWS13?oc=5"
-          },
-          {
-            "title": "Micron Sells Out 2027 HBM, Plans All-in-One Packaging Fab in U.S. - Seoul Economic Daily",
-            "source": "Seoul Economic Daily",
-            "pubDate": "Sat, 19 Dec 2026 01:13:45 GMT",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTW82VGFPTnU5VEdJV29ETHVNS1NVSnR0ei1sNHNYTHZfeFp1a2dPUk82c0FCakk0MEtZbTV1V2k2TnFOaFdZOUZzZ0Z3d1B1WmMwamRBLTFra0hyUXlYa242ZWM4amQzSHNzNGFCSnVWN2l2ZlU0X3BIWmVXTmFITXpvYXMybWNNSzVxWHhiVzMyUF9UWS11eW44bmxtMWh0aVRN?oc=5"
           }
         ]
       },
@@ -16567,18 +16591,66 @@
             "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vRk9rU3Izc2YxZzE4Q0pOY1cwS3JtRGFVRnRPNnc5bE9zNVRnVGYyMGQwWVh4VF8zblZHeG9NaXdPcUJJM3BmdUpKTWljX3dabmREUmVDbEdQVUnSAWBBVV95cUxQdzNDMVJlZ3dkeVN2OGhacF9oaEVyVVVsNURhZ1A0enllY2ZTclgzamZINEM5cnAtclgtbmZMRlVTV0JVV3pjb3VTZ1JITEhzTlUtVUpzMlNlMnhJRmpBaUc?oc=5"
           },
           {
-            "title": "집값·환율 진정됐지만 물가·가계빚은 ‘버티기’…한은, 26일 추가 인상 가닥 - 투데이신문",
-            "source": "투데이신문",
-            "pubDate": "Wed, 25 Nov 2026 08:00:00 GMT",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yQjg5UUt4WTNpX2VpTkZUS2ZvZDhpbVBLeDlBd0dBTmIzVWZsUUJ5WW5BbFJENDVoeGtKZG1QSVdCdXhTZU5CTlhaelpMdVlhcGd6X2lkVDBkTVRYZlktVUQ2Rkgzc3RaZ1U40gFvQVVfeXFMTTZTdDlJajl5NXJfS3M2Slo2LTA3QzlFVjY1TjZldHBhbG51UnY1SUhOajRCSzAyNkRuVFRGcFRlOUVmVnNITjZIbDlEa3RzQk9nMlp2akZKRzB0Znk0eDBZem10YUNIUVVaTnV1aVBF?oc=5"
+            "title": "[다음주 환율전망] 강달러에 다시 고개 든 환율…한은 금통위가 방향 가른다 - 굿모닝경제",
+            "source": "굿모닝경제",
+            "pubDate": "Sat, 21 Nov 2026 08:00:00 GMT",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tcGhMdFY5S0lIY1JtTm9IS2RQVEZOWWRabVBWSW5nalVxS0dkTVJ1QUZjandPcTJrUFNudTIxSy1XN1ctOVlybmhHRDRyWm0wNlBSaldqRkFoTXVJT0Z4LVoyNm0yUU00VDB5TA?oc=5"
           }
         ]
       },
       {
         "query": "삼성전자 SK하이닉스 HBM 반도체 주가 전망",
         "source": "https://news.google.com/rss/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90+SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4+HBM+%EB%B0%98%EB%8F%84%EC%B2%B4+%EC%A3%BC%EA%B0%80+%EC%A0%84%EB%A7%9D&hl=ko&gl=KR&ceid=KR%3Ako",
-        "error": "<HTTPError 429: 'Too Many Requests'>",
-        "items": []
+        "items": [
+          {
+            "title": "삼성전자, 메모리 왕좌 되찾나…D램 이어 HBM도 1위 전망 - 뉴스핌",
+            "source": "뉴스핌",
+            "pubDate": "Mon, 21 Dec 2026 05:11:00 GMT",
+            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1adlI4Y1ZWd05yX1hvUXplZXlBRGlFa1o1NERHdF9oRURsVXhYTDVpcHNTTVdsSlRVaUd0Qk9FTkJERWFvZ3N2X2c4WmREeGxTX0ZmOXBLeWpsSnM0?oc=5"
+          },
+          {
+            "title": "4% 급락하는 이유, SK하이닉스 주가 전망 : 미국 반도체 규제 강화로 다시 하락할까? (feat. HBM 관련주) - 네이버 프리미엄콘텐츠",
+            "source": "네이버 프리미엄콘텐츠",
+            "pubDate": "Tue, 22 Dec 2026 04:05:00 GMT",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQd3ZNbVBGMzNDeUlDMEJodFJ2cTRpNl9TTFVfTXE5YzJNUFNHNXRqeDUwaXZQeWoxemRaU2FZQ1pRb1poNTc1VHZpTExmLUFJRWQwX09ab3MxaGdjWkd5dVBNOUdnbDRnXzhzeHdmRFpjN1BVR29HRm1WSHpXcFVLMlQ2QQ?oc=5"
+          },
+          {
+            "title": "“지금이 마지막 탈출 기회?”… 삼성전자·SK하이닉스 주가 30년간 못 돌아올 수도 - 전자신문",
+            "source": "전자신문",
+            "pubDate": "Fri, 18 Dec 2026 01:50:00 GMT",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82ckRXeVdzR2xDRTIta09KMEFiS1lKV2g0ekRCZGZ3UWxicnFOZ1hLaVl6a0ItcksxTV83bGV4a0ZMWHJxaDEyWENGSTVZQQ?oc=5"
+          },
+          {
+            "title": "삼전 60만원 vs 23만원·하닉 380만원 vs 105만원…극과 극 목표주가, 왜? - 매일경제",
+            "source": "매일경제",
+            "pubDate": "Fri, 18 Dec 2026 21:04:52 GMT",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IMXl5dzJubHdsbnZpanBTNkxSckNlQXdUd3p2UVE5bTVkWURQWnRUaGF3SDMwMm5HcmZfbjZ2bnQxRmI4U05vQ1pDZzlLYnpWdHc?oc=5"
+          },
+          {
+            "title": "삼성전자·SK하이닉스 주가 전망…마이크론 급락, 2027년 HBM은 완판 - 미디어원",
+            "source": "미디어원",
+            "pubDate": "Sat, 19 Dec 2026 15:47:14 GMT",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE05ZnhTcjkzV1NRVzlOTXljTS16Tml3N3RUbm5VMFlkLXZWa3JlSUlHOG4wY3VNNmxqSUlYakxiM0h4dkFMWmlUbHlhUmktaDEzMU9pRGxCT3Q2TTRkNEhMWmlGUGVsMTZxYjFpLXpvQTdMZw?oc=5"
+          },
+          {
+            "title": "‘18만 전자·120만 닉스’ 다시 보려면 30년? 반도체 전문가의 경고 - 주간조선",
+            "source": "주간조선",
+            "pubDate": "Fri, 18 Dec 2026 00:15:06 GMT",
+            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE53bm0xeUN3OFF6VjNfejJrUzZkQU5YTzV1Z1VXM3lFcjV3T1R4SmIzTG5KWDVfTHN0aGc5M25OenJXYjltOHpHR1NlbEFWQVhWMWpibFpxR1BjVmxWSTl4SzJGaUloZEJLREZj?oc=5"
+          },
+          {
+            "title": "지금은 사지 마세요…삼성전자·SK하이닉스, 내년 상반기 전망 나왔다 - 위키트리",
+            "source": "위키트리",
+            "pubDate": "Tue, 15 Dec 2026 04:37:00 GMT",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKQ1NoNzFsa2VlZ1lEdkRPTEJDNktJeVRkaS1IM2VGN0otdE1wNmdtekJ6c2tweW16c2M3cTN5UXcySzNSNW9ybktRbUhiTUU0ZE5iWHhB?oc=5"
+          },
+          {
+            "title": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 [종목+] - 한국경제",
+            "source": "한국경제",
+            "pubDate": "Sat, 19 Dec 2026 12:13:15 GMT",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wWDZuVHNtWVl4akRpMW9KT3pDVE9MZ0pVR3p5QzFVa1lVbjZ0QWFTT2ZUOWRWTmhRUm5PNG1Nc25IdmxDRkU4ZXV4ejg3SW9rZUF0MWN1YjR5dw?oc=5"
+          }
+        ]
       }
     ],
     "run_phase": "close",
@@ -16586,10 +16658,10 @@
   },
   "prediction": {
     "market": "KOSPI",
-    "generated_at_utc": "2026-12-22T07:17:04+00:00",
-    "total_score": 5.37,
-    "positive_score": 6.0,
-    "negative_score": -0.63,
+    "generated_at_utc": "2026-12-22T14:52:36+00:00",
+    "total_score": 4.55,
+    "positive_score": 6.05,
+    "negative_score": -1.5,
     "short_term": {
       "label": "상승 우세",
       "confidence": "중간~높음",
@@ -16635,7 +16707,7 @@
         "id": "fx_krw",
         "category": "환율",
         "factor": "USD/KRW",
-        "observed": "1,341.32, 1M -0.22%",
+        "observed": "1,337.80, 1M -0.48%",
         "direction": "하락",
         "score": 0.5,
         "weight": "높음",
@@ -16645,7 +16717,7 @@
         "id": "sox_short_term",
         "category": "글로벌/반도체",
         "factor": "Philadelphia SOX 단기 흐름",
-        "observed": "1W +13.95%, 1M +7.49%",
+        "observed": "1W +8.17%, 1M +13.72%",
         "direction": "하락",
         "score": 1.0,
         "weight": "높음",
@@ -16665,9 +16737,9 @@
         "id": "us_rates",
         "category": "금리",
         "factor": "미국 10년물",
-        "observed": "5.010%, 1M -0.83%",
+        "observed": "5.009%, 1M +1.97%",
         "direction": "하락",
-        "score": 0.0,
+        "score": -1.0,
         "weight": "중간~높음",
         "rationale": "미 장기금리 상승은 성장주와 고PER 반도체 밸류에이션을 압박한다."
       },
@@ -16675,7 +16747,7 @@
         "id": "risk_vix",
         "category": "리스크",
         "factor": "VIX",
-        "observed": "17.00",
+        "observed": "17.75",
         "direction": "상승",
         "score": 1.0,
         "weight": "중간",
@@ -16685,7 +16757,7 @@
         "id": "oil",
         "category": "원자재",
         "factor": "WTI 유가",
-        "observed": "81.74달러, 1M -2.67%",
+        "observed": "83.85달러, 1M -0.15%",
         "direction": "하락",
         "score": 0.0,
         "weight": "중간",
@@ -16715,16 +16787,16 @@
         "id": "feedback_next_session_adjustment",
         "category": "피드백",
         "factor": "전일 09시 예측 vs 마감 장세",
-        "observed": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.90%)",
-        "direction": "하락",
-        "score": -0.13,
+        "observed": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.22%)",
+        "direction": "상승",
+        "score": 0.05,
         "weight": "동적",
         "rationale": "전일 오전 예측과 마감 장세의 적중/불일치 결과를 다음 장세 예측 점수에 반영한다."
       }
     ],
     "tail_guard": {
       "applied": false,
-      "vix": 17.0,
+      "vix": 17.75,
       "threshold": 28.0,
       "cap": 0.4
     },
@@ -16735,19 +16807,19 @@
     },
     "feedback": {
       "applied": true,
-      "score_adjustment": -0.13,
-      "summary": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.90%)",
-      "samples": 111,
-      "hit_rate": 0.4324,
+      "score_adjustment": 0.05,
+      "summary": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.22%)",
+      "samples": 112,
+      "hit_rate": 0.4375,
       "last_actual_bias": "bullish"
     },
     "market_models": {
       "KOSPI": {
         "market": "KOSPI",
-        "generated_at_utc": "2026-12-22T07:17:04+00:00",
-        "total_score": 5.37,
-        "positive_score": 6.0,
-        "negative_score": -0.63,
+        "generated_at_utc": "2026-12-22T14:52:36+00:00",
+        "total_score": 4.55,
+        "positive_score": 6.05,
+        "negative_score": -1.5,
         "short_term": {
           "label": "상승 우세",
           "confidence": "중간~높음",
@@ -16793,7 +16865,7 @@
             "id": "fx_krw",
             "category": "환율",
             "factor": "USD/KRW",
-            "observed": "1,341.32, 1M -0.22%",
+            "observed": "1,337.80, 1M -0.48%",
             "direction": "하락",
             "score": 0.5,
             "weight": "높음",
@@ -16803,7 +16875,7 @@
             "id": "sox_short_term",
             "category": "글로벌/반도체",
             "factor": "Philadelphia SOX 단기 흐름",
-            "observed": "1W +13.95%, 1M +7.49%",
+            "observed": "1W +8.17%, 1M +13.72%",
             "direction": "하락",
             "score": 1.0,
             "weight": "높음",
@@ -16823,9 +16895,9 @@
             "id": "us_rates",
             "category": "금리",
             "factor": "미국 10년물",
-            "observed": "5.010%, 1M -0.83%",
+            "observed": "5.009%, 1M +1.97%",
             "direction": "하락",
-            "score": 0.0,
+            "score": -1.0,
             "weight": "중간~높음",
             "rationale": "미 장기금리 상승은 성장주와 고PER 반도체 밸류에이션을 압박한다."
           },
@@ -16833,7 +16905,7 @@
             "id": "risk_vix",
             "category": "리스크",
             "factor": "VIX",
-            "observed": "17.00",
+            "observed": "17.75",
             "direction": "상승",
             "score": 1.0,
             "weight": "중간",
@@ -16843,7 +16915,7 @@
             "id": "oil",
             "category": "원자재",
             "factor": "WTI 유가",
-            "observed": "81.74달러, 1M -2.67%",
+            "observed": "83.85달러, 1M -0.15%",
             "direction": "하락",
             "score": 0.0,
             "weight": "중간",
@@ -16873,16 +16945,16 @@
             "id": "feedback_next_session_adjustment",
             "category": "피드백",
             "factor": "전일 09시 예측 vs 마감 장세",
-            "observed": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.90%)",
-            "direction": "하락",
-            "score": -0.13,
+            "observed": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.22%)",
+            "direction": "상승",
+            "score": 0.05,
             "weight": "동적",
             "rationale": "전일 오전 예측과 마감 장세의 적중/불일치 결과를 다음 장세 예측 점수에 반영한다."
           }
         ],
         "tail_guard": {
           "applied": false,
-          "vix": 17.0,
+          "vix": 17.75,
           "threshold": 28.0,
           "cap": 0.4
         },
@@ -16893,19 +16965,19 @@
         },
         "feedback": {
           "applied": true,
-          "score_adjustment": -0.13,
-          "summary": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.90%)",
-          "samples": 111,
-          "hit_rate": 0.4324,
+          "score_adjustment": 0.05,
+          "summary": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.22%)",
+          "samples": 112,
+          "hit_rate": 0.4375,
           "last_actual_bias": "bullish"
         }
       },
       "KOSDAQ": {
         "market": "KOSDAQ",
-        "generated_at_utc": "2026-12-22T07:17:04+00:00",
-        "total_score": 5.37,
-        "positive_score": 6.0,
-        "negative_score": -0.63,
+        "generated_at_utc": "2026-12-22T14:52:36+00:00",
+        "total_score": 4.55,
+        "positive_score": 6.05,
+        "negative_score": -1.5,
         "short_term": {
           "label": "상승 우세",
           "confidence": "중간~높음",
@@ -16951,7 +17023,7 @@
             "id": "fx_krw",
             "category": "환율",
             "factor": "USD/KRW",
-            "observed": "1,341.32, 1M -0.22%",
+            "observed": "1,337.80, 1M -0.48%",
             "direction": "하락",
             "score": 0.5,
             "weight": "높음",
@@ -16961,7 +17033,7 @@
             "id": "sox_short_term",
             "category": "글로벌/반도체",
             "factor": "Philadelphia SOX 단기 흐름",
-            "observed": "1W +13.95%, 1M +7.49%",
+            "observed": "1W +8.17%, 1M +13.72%",
             "direction": "하락",
             "score": 1.0,
             "weight": "높음",
@@ -16981,9 +17053,9 @@
             "id": "us_rates",
             "category": "금리",
             "factor": "미국 10년물",
-            "observed": "5.010%, 1M -0.83%",
+            "observed": "5.009%, 1M +1.97%",
             "direction": "하락",
-            "score": 0.0,
+            "score": -1.0,
             "weight": "중간~높음",
             "rationale": "미 장기금리 상승은 성장주와 고PER 반도체 밸류에이션을 압박한다."
           },
@@ -16991,7 +17063,7 @@
             "id": "risk_vix",
             "category": "리스크",
             "factor": "VIX",
-            "observed": "17.00",
+            "observed": "17.75",
             "direction": "상승",
             "score": 1.0,
             "weight": "중간",
@@ -17001,7 +17073,7 @@
             "id": "oil",
             "category": "원자재",
             "factor": "WTI 유가",
-            "observed": "81.74달러, 1M -2.67%",
+            "observed": "83.85달러, 1M -0.15%",
             "direction": "하락",
             "score": 0.0,
             "weight": "중간",
@@ -17031,16 +17103,16 @@
             "id": "feedback_next_session_adjustment",
             "category": "피드백",
             "factor": "전일 09시 예측 vs 마감 장세",
-            "observed": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.90%)",
-            "direction": "하락",
-            "score": -0.13,
+            "observed": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.22%)",
+            "direction": "상승",
+            "score": 0.05,
             "weight": "동적",
             "rationale": "전일 오전 예측과 마감 장세의 적중/불일치 결과를 다음 장세 예측 점수에 반영한다."
           }
         ],
         "tail_guard": {
           "applied": false,
-          "vix": 17.0,
+          "vix": 17.75,
           "threshold": 28.0,
           "cap": 0.4
         },
@@ -17051,10 +17123,10 @@
         },
         "feedback": {
           "applied": true,
-          "score_adjustment": -0.13,
-          "summary": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.90%)",
-          "samples": 111,
-          "hit_rate": 0.4324,
+          "score_adjustment": 0.05,
+          "summary": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.22%)",
+          "samples": 112,
+          "hit_rate": 0.4375,
           "last_actual_bias": "bullish"
         }
       }
@@ -17088,7 +17160,7 @@
     "intraday_review": {
       "phase": "close",
       "morning_generated_kst": "2026-12-22T14:48:37+09:00",
-      "close_generated_kst": "2026-12-22T16:14:45+09:00",
+      "close_generated_kst": "2026-12-22T23:50:13+09:00",
       "trading_date": "2026-12-22",
       "morning_prediction_label": "상승 우세",
       "morning_prediction_bias": "bullish",
@@ -17131,6 +17203,9 @@
         "kospi_change_pct": 0.22,
         "close_generated_kst": "2026-12-22T16:14:45+09:00",
         "trading_date": "2026-12-22"
+      },
+      "last_skipped_feedback": {
+        "reason": "이미 2026-12-22 마감 피드백을 반영했습니다."
       }
     }
   }
