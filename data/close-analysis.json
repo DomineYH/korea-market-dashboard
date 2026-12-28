@@ -1,30 +1,30 @@
 {
   "phase": "close",
-  "morning_generated_kst": "2026-12-25T13:55:19+09:00",
-  "close_generated_kst": "2026-12-25T23:34:16+09:00",
-  "trading_date": "2026-12-25",
+  "morning_generated_kst": "2026-12-28T14:04:33+09:00",
+  "close_generated_kst": "2026-12-28T16:14:37+09:00",
+  "trading_date": "2026-12-28",
   "morning_prediction_label": "상승 우세",
   "morning_prediction_bias": "bullish",
   "close_prediction_label": "상승 우세",
   "primary_market": "KOSPI",
   "primary_hit": false,
-  "feedback_eligible": false,
-  "feedback_reason": "KOSPI 당일 변화율이 0.00%로 기록되어(스테일 지수 스냅샷 의심) 피드백 표본에서 제외했습니다.",
+  "feedback_eligible": true,
+  "feedback_reason": "동일 거래일 오전 예측과 마감 데이터를 비교했습니다.",
   "markets": {
     "KOSPI": {
-      "morning": 5246.4302,
-      "close": 5246.4302,
-      "change_pct": 0.0
+      "morning": 5163.4399,
+      "close": 5139.0898,
+      "change_pct": -0.47
     },
     "KOSDAQ": {
-      "morning": 737.23,
-      "close": 737.23,
-      "change_pct": 0.0
+      "morning": 737.98,
+      "close": 737.7,
+      "change_pct": -0.04
     }
   },
   "adjustment": {
-    "action": "피드백 보류",
-    "reason": "KOSPI 당일 변화율이 0.00%로 기록되어(스테일 지수 스냅샷 의심) 피드백 표본에서 제외했습니다.",
-    "applied": false
+    "action": "수정 적용: 수급·환율·업종 가중치 재검토 플래그",
+    "reason": "오전 9시 예측과 KOSPI 당일 방향이 어긋났습니다. 오후 4시 데이터로 latest 모델을 재계산하고 다음 자동 갱신의 검토 플래그로 남깁니다.",
+    "applied": true
   }
 }

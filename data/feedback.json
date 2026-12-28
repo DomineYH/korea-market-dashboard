@@ -1,21 +1,18 @@
 {
   "version": 1,
-  "samples": 114,
+  "samples": 115,
   "hits": 51,
-  "misses": 63,
-  "hit_rate": 0.4474,
-  "next_session_score_adjustment": 0.08,
-  "last_actual_bias": "neutral",
+  "misses": 64,
+  "hit_rate": 0.4435,
+  "next_session_score_adjustment": -0.31,
+  "last_actual_bias": "bearish",
   "last_feedback": {
-    "summary": "전일 09시 예측 적중: 예측=bullish, 실제=neutral(+0.08%)",
-    "hit": true,
+    "summary": "전일 09시 예측 불일치: 예측=bullish, 실제=bearish(-0.47%)",
+    "hit": false,
     "predicted_bias": "bullish",
-    "actual_bias": "neutral",
-    "kospi_change_pct": 0.08,
-    "close_generated_kst": "2026-12-24T16:13:46+09:00",
-    "trading_date": "2026-12-24"
-  },
-  "last_skipped_feedback": {
-    "reason": "KOSPI 당일 변화율이 0.00%로 기록되어(스테일 지수 스냅샷 의심) 피드백 표본에서 제외했습니다."
+    "actual_bias": "bearish",
+    "kospi_change_pct": -0.47,
+    "close_generated_kst": "2026-12-28T16:14:37+09:00",
+    "trading_date": "2026-12-28"
   }
 }
