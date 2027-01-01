@@ -1,7 +1,7 @@
 {
   "snapshot": {
-    "generated_utc": "2027-01-01T05:42:34Z",
-    "generated_kst": "2027-01-01T14:42:34+09:00",
+    "generated_utc": "2027-01-01T07:14:23Z",
+    "generated_kst": "2027-01-01T16:14:23+09:00",
     "naver_indices": {
       "KOSPI": {
         "source": "https://finance.naver.com/sise/sise_index.naver?code=KOSPI"
@@ -16599,16 +16599,16 @@
             "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qdUlrM3hLM0NDb1dhOXBiY3JfTVZUMEZBMlowR2t1UDNUVEcwTEpBTi1UMnk2TmZobS1aSmpHQkliUVprdVZjOXNwX1Z5ZUdhVW1V0gFYQVVfeXFMUE5yYzlCR2ZnTzFLNmxBRU5yNmtwanZsMWRHdkEtcFNES1B5dGU0dEo3NllPZWFkMkVGeExQZnNxYXlUV1kzaTNYSWc3WnRFRnV5UDhFUlpaeA?oc=5"
           },
           {
-            "title": "주가는 고점서 반토막, 판은 뒤집히는 중…삼성전자 'HBM 1위 탈환' 시나리오 - 투데이e코노믹",
-            "source": "투데이e코노믹",
-            "pubDate": "Thu, 31 Dec 2026 06:15:11 GMT",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yX3REcEtZbDhvMXlhSk1kWlFlalZDQzRGdEZfYnhKMjU2cjhuano2WXFzcFdBOFB2RXc3dWtVbzhJcGU2Z0dHRW9RVGFZLVBJVDJPcERBR2xzQ3pmZmJHRXVfcFU2b2c?oc=5"
-          },
-          {
             "title": "삼성전자·SK하이닉스 합산 영업익 1000조원 전망에도 목표주가 하향 - ABC뉴스",
             "source": "ABC뉴스",
             "pubDate": "Thu, 31 Dec 2026 02:37:21 GMT",
             "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pOEFQX0NXRFAxZVVKSEV0SmZyWnJrRWxCLW9aMkoyNGp2SUFxX3Y2ZDZydzlITEpRRzBsMks4Nm1aYkQ3YlZvMkxaTDRaT2t5X3lJTDQxR29pbjJtVVcwTFUwd9IBZ0FVX3lxTE13TjJ2by1HWkNERlpHYjBFV21tTTVHUDNpZXc2Wms1Y1NwenM4bjU0bWFwWTNwZ3d0dFRxSms3dzg3ejZGMFBVbXRPbFpfS0JwOW9objNNX1pwVFg0VFJRVXV6V0hCRXc?oc=5"
+          },
+          {
+            "title": "주가는 고점서 반토막, 판은 뒤집히는 중…삼성전자 'HBM 1위 탈환' 시나리오 - 투데이e코노믹",
+            "source": "투데이e코노믹",
+            "pubDate": "Thu, 31 Dec 2026 06:15:11 GMT",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yX3REcEtZbDhvMXlhSk1kWlFlalZDQzRGdEZfYnhKMjU2cjhuano2WXFzcFdBOFB2RXc3dWtVbzhJcGU2Z0dHRW9RVGFZLVBJVDJPcERBR2xzQ3pmZmJHRXVfcFU2b2c?oc=5"
           },
           {
             "title": "반도체삼국지｜삼전·하닉, 내년 매출 1561조 전망…예상 PER은 2배대 - OBC 뉴스",
@@ -16625,12 +16625,12 @@
         ]
       }
     ],
-    "run_phase": "morning",
-    "run_phase_label": "오전 9시 예측"
+    "run_phase": "close",
+    "run_phase_label": "오후 4시 당일 장세 분석 및 수정 적용"
   },
   "prediction": {
     "market": "KOSPI",
-    "generated_at_utc": "2027-01-01T05:44:56+00:00",
+    "generated_at_utc": "2027-01-01T07:16:47+00:00",
     "total_score": 2.59,
     "positive_score": 5.09,
     "negative_score": -2.5,
@@ -16788,7 +16788,7 @@
     "market_models": {
       "KOSPI": {
         "market": "KOSPI",
-        "generated_at_utc": "2027-01-01T05:44:56+00:00",
+        "generated_at_utc": "2027-01-01T07:16:47+00:00",
         "total_score": 2.59,
         "positive_score": 5.09,
         "negative_score": -2.5,
@@ -16946,7 +16946,7 @@
       },
       "KOSDAQ": {
         "market": "KOSDAQ",
-        "generated_at_utc": "2027-01-01T05:44:56+00:00",
+        "generated_at_utc": "2027-01-01T07:16:47+00:00",
         "total_score": 2.59,
         "positive_score": 5.09,
         "negative_score": -2.5,
@@ -17127,7 +17127,58 @@
         }
       }
     },
-    "run_phase": "morning",
-    "run_phase_label": "오전 9시 예측"
+    "run_phase": "close",
+    "run_phase_label": "오후 4시 당일 장세 분석 및 수정 적용",
+    "intraday_review": {
+      "phase": "close",
+      "morning_generated_kst": "2027-01-01T14:42:34+09:00",
+      "close_generated_kst": "2027-01-01T16:14:23+09:00",
+      "trading_date": "2027-01-01",
+      "morning_prediction_label": "상승 우세",
+      "morning_prediction_bias": "bullish",
+      "close_prediction_label": "상승 우세",
+      "primary_market": "KOSPI",
+      "primary_hit": false,
+      "feedback_eligible": false,
+      "feedback_reason": "KOSPI 당일 변화율이 0.00%로 기록되어(스테일 지수 스냅샷 의심) 피드백 표본에서 제외했습니다.",
+      "markets": {
+        "KOSPI": {
+          "morning": 5177.7998,
+          "close": 5177.7998,
+          "change_pct": 0.0
+        },
+        "KOSDAQ": {
+          "morning": 779.11,
+          "close": 779.11,
+          "change_pct": 0.0
+        }
+      },
+      "adjustment": {
+        "action": "피드백 보류",
+        "reason": "KOSPI 당일 변화율이 0.00%로 기록되어(스테일 지수 스냅샷 의심) 피드백 표본에서 제외했습니다.",
+        "applied": false
+      }
+    },
+    "next_feedback": {
+      "version": 1,
+      "samples": 117,
+      "hits": 53,
+      "misses": 64,
+      "hit_rate": 0.453,
+      "next_session_score_adjustment": 0.09,
+      "last_actual_bias": "bullish",
+      "last_feedback": {
+        "summary": "전일 09시 예측 적중: 예측=bullish, 실제=bullish(+0.59%)",
+        "hit": true,
+        "predicted_bias": "bullish",
+        "actual_bias": "bullish",
+        "kospi_change_pct": 0.59,
+        "close_generated_kst": "2026-12-30T16:16:09+09:00",
+        "trading_date": "2026-12-30"
+      },
+      "last_skipped_feedback": {
+        "reason": "KOSPI 당일 변화율이 0.00%로 기록되어(스테일 지수 스냅샷 의심) 피드백 표본에서 제외했습니다."
+      }
+    }
   }
 }
